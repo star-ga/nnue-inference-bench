@@ -8,6 +8,7 @@
   One NNUE network, five implementations (Python, C++ scalar, C++ AVX2, MIND, CUDA),
   checked bit for bit against each other and timed on the same positions.
 </p>
+<p align="center">Developed by STARGA, Inc. (<a href="https://star.ga">https://star.ga</a>)</p>
 
 ## What it is
 

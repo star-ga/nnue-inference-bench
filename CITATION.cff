@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "NNUE Inference Bench"
+type: software
+authors:
+  - name: "STARGA, Inc."
+    website: "https://star.ga"
+repository-code: "https://github.com/star-ga/nnue-inference-bench"
+url: "https://mindlang.dev"
+license: MIT
