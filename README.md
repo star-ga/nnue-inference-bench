@@ -32,15 +32,16 @@ timing is reported.
 - CI (Linux and Windows) builds the C++ paths and gates the Python, C++ scalar and
   C++ AVX2 paths on bit identity with a pinned reference checksum.
 - The MIND and CUDA paths are run locally (they need `mindc` and an NVIDIA GPU).
-- The MIND kernel needs a `mindc` built from the [MIND repository](https://github.com/star-ga/mind)
-  `main` branch (tested at commit `5724a6ee`, version 0.10.2). The prebuilt
-  v0.10.2 release binary predates the runtime-indexed tensor parameters it uses
-  and stops with `missing type information ... while lowering binop`.
+- The MIND kernel builds with the released [`mindc`](https://github.com/star-ga/mind/releases)
+  0.10.6 and gives the reference checksum. The results below were measured with a `mindc`
+  built from commit `5724a6ee` (version 0.10.2). The prebuilt v0.10.2 release binary
+  predates the runtime-indexed tensor parameters that the kernel uses and stops with
+  `missing type information ... while lowering binop`.
 
 ## Quick start
 
 Requirements: Python 3.11+ with NumPy, CMake 3.24+, a C++17 compiler.
-Optional: a MIND 0.10.4 compiler (see above) with the LLVM/MLIR tools it calls,
+Optional: a MIND compiler (see above) with the LLVM/MLIR tools it calls,
 and a CUDA toolkit with an NVIDIA GPU.
 
 ```bash
