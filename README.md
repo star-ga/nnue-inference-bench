@@ -33,7 +33,7 @@ timing is reported.
   C++ AVX2 paths on bit identity with a pinned reference checksum.
 - The MIND and CUDA paths are run locally (they need `mindc` and an NVIDIA GPU).
 - The MIND kernel builds with the released [`mindc`](https://github.com/star-ga/mind/releases)
-  0.10.6 and gives the reference checksum. The results below were measured with a `mindc`
+  0.10.8 and gives the reference checksum. The results below were measured with a `mindc`
   built from commit `5724a6ee` (version 0.10.2). The prebuilt v0.10.2 release binary
   predates the runtime-indexed tensor parameters that the kernel uses and stops with
   `missing type information ... while lowering binop`.
